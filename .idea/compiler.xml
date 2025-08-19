@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <option name="defaultObfuscationEnv" value="named:intermediary" />
+        <option name="inMapFileNamedIntermediary" value="C:\Users\s_tun\.gradle\caches\fabric-loom\1.21.4\net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2\mappings.tiny" />
+        <option name="outMapFileNamedIntermediary" value="C:\Users\s_tun\Desktop\Astera1.21.4-master\build\loom-cache\mixin-map-net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2.main.tiny" />
+        <option name="outRefMapFile" value="C:\Users\s_tun\Desktop\Astera1.21.4-master\build\classes\java\main\astera-refmap.json" />
+        <option name="quiet" value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.36/5a30490a6e14977d97d9c73c924c1f1b5311ea95/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="Astera1.21.4-master.main" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <option name="defaultObfuscationEnv" value="named:intermediary" />
+        <option name="inMapFileNamedIntermediary" value="C:\Users\s_tun\.gradle\caches\fabric-loom\1.21.4\net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2\mappings.tiny" />
+        <option name="outMapFileNamedIntermediary" value="C:\Users\s_tun\Desktop\Astera1.21.4-master\build\loom-cache\mixin-map-net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2.test.tiny" />
+        <option name="outRefMapFile" value="C:\Users\s_tun\Desktop\Astera1.21.4-master\build\classes\java\test\test-astera-refmap.json" />
+        <option name="quiet" value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.36/5a30490a6e14977d97d9c73c924c1f1b5311ea95/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="Astera1.21.4-master.test" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <option name="defaultObfuscationEnv" value="named:intermediary" />
+        <option name="inMapFileNamedIntermediary" value="C:\Users\s_tun\.gradle\caches\fabric-loom\1.21.4\net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2\mappings.tiny" />
+        <option name="outMapFileNamedIntermediary" value="C:\Users\s_tun\Desktop\astera\build\loom-cache\mixin-map-net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2.main.tiny" />
+        <option name="outRefMapFile" value="C:\Users\s_tun\Desktop\astera\build\classes\java\main\astera-refmap.json" />
+        <option name="quiet" value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.36/5a30490a6e14977d97d9c73c924c1f1b5311ea95/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="astera.main" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <option name="defaultObfuscationEnv" value="named:intermediary" />
+        <option name="inMapFileNamedIntermediary" value="C:\Users\s_tun\.gradle\caches\fabric-loom\1.21.4\net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2\mappings.tiny" />
+        <option name="outMapFileNamedIntermediary" value="C:\Users\s_tun\Desktop\astera\build\loom-cache\mixin-map-net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2.test.tiny" />
+        <option name="outRefMapFile" value="C:\Users\s_tun\Desktop\astera\build\classes\java\test\test-astera-refmap.json" />
+        <option name="quiet" value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.36/5a30490a6e14977d97d9c73c924c1f1b5311ea95/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="astera.test" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="21" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_STRING" value="-Xlint:-processing -AoutRefMapFile=C:\Users\s_tun\Desktop\astera\build\classes\java\main\astera-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\s_tun\Desktop\astera\build\loom-cache\mixin-map-net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\s_tun\.gradle\caches\fabric-loom\1.21.4\net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2\mappings.tiny" />
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Astera1.21.4-master.test" options="-Xlint:-processing -AoutRefMapFile=C:\Users\s_tun\Desktop\Astera1.21.4-master\build\classes\java\test\test-astera-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\s_tun\Desktop\Astera1.21.4-master\build\loom-cache\mixin-map-net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\s_tun\.gradle\caches\fabric-loom\1.21.4\net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2\mappings.tiny" />
+      <module name="astera.test" options="-Xlint:-processing -AoutRefMapFile=C:\Users\s_tun\Desktop\astera\build\classes\java\test\test-astera-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Users\s_tun\Desktop\astera\build\loom-cache\mixin-map-net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\s_tun\.gradle\caches\fabric-loom\1.21.4\net.fabricmc.yarn.1_21_4.1.21.4+build.2-v2\mappings.tiny" />
+    </option>
+  </component>
+</project>
