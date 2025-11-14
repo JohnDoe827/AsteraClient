@@ -7,7 +7,7 @@
 <h1>[ credits ]</h1>
 
 **Astera developers**: [Tinkoprof](https://github.com/tinkoprofplus)<br>
-**Sorry For Stealing Readme**: [ImLegiitXD/Sn0w](https://github.com/ImLegiitXD/Sn0w)<br>
+**For Stealing Readme**: [ImLegiitXD/Sn0w](https://github.com/ImLegiitXD/Sn0w)<br>
 **providing jar**: ???
 </div>
 
